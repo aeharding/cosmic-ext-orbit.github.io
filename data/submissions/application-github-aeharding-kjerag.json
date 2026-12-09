@@ -1,0 +1,8 @@
+{
+  "category": "applications",
+  "name": "Kjerag",
+  "description": "Native 360 (.insv) video player for COSMIC, in Rust",
+  "repo": "https://github.com/aeharding/kjerag",
+  "icon": "https://raw.githubusercontent.com/aeharding/kjerag/refs/heads/main/resources/icons/hicolor/scalable/apps/dev.harding.Kjerag.svg",
+  "developer": "aeharding"
+}
